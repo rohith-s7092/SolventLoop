@@ -13,6 +13,13 @@ The passive case uses a 1,000 kg/h feed at 40 wt% NMP. The original idealised sc
 
 This was a self-directed, AI-assisted computational study. High-temperature fluid properties, equipment quotes and plant measurements would be needed for an installation decision.
 
+## Languages and engineering tools
+
+| Language or tool | Contribution |
+| --- | --- |
+| DWSIM | Simulated the vacuum distillation column, feed preheating and vapour recompression flowsheets. |
+| MATLAB | Compared heat and electricity demand across cases and plotted the retrofit economics against the assumed capital cost. |
+
 ## Engineering reports and technical reviews
 
 | Study | Engineering report | Technical review |
