@@ -13,6 +13,12 @@ The passive case uses a 1,000 kg/h feed at 40 wt% NMP. The original idealised sc
 
 This was a self-directed, AI-assisted computational study. High-temperature fluid properties, equipment quotes and plant measurements would be needed for an installation decision.
 
+## Retrofit decision
+
+![Capital cost decision chart. Break-even at USD 235,756. The assumed USD 500,000 installation falls in the negative-NPV region.](figures/retrofit-decision.png)
+
+Against the same-column passive case, the assumed installation costs **about USD 264,244 more** than the model can justify. Its estimated net present value (NPV) is **−USD 332,098**. The gap between the two capital costs and the discounted NPV are different quantities. The threshold depends on the study’s utility prices and cash-flow assumptions. [MVR technical review](reports/mvr-technical-review.pdf)
+
 ## Languages and engineering tools
 
 | Language or tool | Contribution |
