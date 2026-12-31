@@ -13,6 +13,15 @@ The passive case uses a 1,000 kg/h feed at 40 wt% NMP. The original idealised sc
 
 This was a self-directed, AI-assisted computational study. High-temperature fluid properties, equipment quotes and plant measurements would be needed for an installation decision.
 
+## Engineering reports and technical reviews
+
+| Study | Engineering report | Technical review |
+| --- | --- | --- |
+| Vacuum distillation and feed preheating | [Simulation report](reports/passive-engineering-report.pdf) | [Passive heat-recovery review](reports/passive-technical-review.pdf) |
+| Four-stage vapour recompression | [Intensified engineering report](reports/mvr-engineering-report.pdf) | [MVR technical review](reports/mvr-technical-review.pdf) |
+
+These reports document the original studies. The corrected results above include pressure loss and heat loss for the passive exchanger. The MVR comparison depends on the selected reference and the relative value of heat and electricity.
+
 ## Flowsheet and thermal analysis
 
 ![Native DWSIM flowsheet for the selected vapour recompression configuration.](figures/dwsim-flowsheet.png)
